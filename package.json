@@ -5,7 +5,8 @@
     "main": "index.js",
     "type": "commonjs",
     "scripts": {
-        "start": "node ./index.js"
+        "start": "node ./index.js",
+        "test": "node --check ./index.js"
     },
     "keywords": [
         "library",
@@ -23,7 +24,6 @@
         "@hapi/boom": "^10.0.1",
         "@itsliaaa/baileys": "git+https://github.com/itsliaaa/baileys.git#b1c3b684b64e584d7d6f2e51220cc5e8d69f148b",
         "@upstash/redis": "^1.34.4",
-        "awesome-phonenumber": "^6.4.0",
         "axios": "^0.27.2",
         "chalk": "^4.1.2",
         "fflate": "^0.8.2",
